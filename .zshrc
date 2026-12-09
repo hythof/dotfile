@@ -167,11 +167,12 @@ ccusage() {
     BEGIN {
       $start = timelocal(0, 0, 0, (localtime)[3..5]);
       %rates = (
-        "claude-opus-4-8"  => [5, 25, 6.25, 10, .5],
-        "claude-opus-5"    => [5, 25, 6.25, 10, .5],
-        "claude-opus-5-5"  => [4, 20, 5, 8, .2],
-        "claude-sonnet-5"  => [2, 10, 2.5, 4, .2],
-        "claude-fable-5-1" => [10, 50, 12.5, 20, .25],
+        "claude-opus-4-8"   => [5, 25, 6.25, 10, .5],
+        "claude-opus-5"     => [5, 25, 6.25, 10, .5],
+        "claude-opus-5-5"   => [4, 20, 5, 8, .2],
+        "claude-sonnet-5-5" => [2, 10, 2.5, 4, .2],
+        "claude-fable-5-1"  => [10, 50, 12.5, 20, .25],
+        "claude-fable-5-2"  => [8, 40, 10, 16, .2],
         "anthropic.claude-haiku-4-5-20251001-v1:0" => [1, 5, 1.25, 2, .1],
       );
     }
